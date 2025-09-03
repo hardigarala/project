@@ -1,0 +1,140 @@
+/* ---------------- Responsive Media Queries ---------------- */
+
+/* Extra large desktops (≤1440px) */
+@media (max-width: 1440px) {
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+  .sec-one h1 {
+    font-size: 55px;
+  }
+  .sec-one p {
+    font-size: 22px;
+  }
+}
+
+/* Large desktops & laptops (≤1200px) */
+@media (max-width: 1200px) {
+  .container {
+    width: 95%;
+  }
+  nav img {
+    width: 130px;
+  }
+  .sec-one h1 {
+    font-size: 48px;
+  }
+  .sec-one p {
+    font-size: 20px;
+  }
+  .image-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets landscape & small laptops (≤992px) */
+@media (max-width: 992px) {
+  .d-flex {
+    flex-wrap: wrap;
+  }
+  nav ul {
+    display: none; /* later replace with hamburger menu */
+  }
+  .col-50,
+  .col-40,
+  .col-60,
+  .col-30 {
+    width: 100%;
+    text-align: center;
+  }
+  .sec-one h1 {
+    font-size: 42px;
+  }
+  .sec-one p {
+    font-size: 18px;
+    width: 100%;
+  }
+  .sec-2 img,
+  .sec6 img {
+    width: 100%;
+    padding: 20px;
+  }
+  .sec-5-box {
+    width: 90%;
+  }
+  .image-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+/* Tablets portrait (≤768px) */
+@media (max-width: 768px) {
+  .sec-one h1 {
+    font-size: 32px;
+  }
+  .sec-one p {
+    font-size: 16px;
+  }
+  .hero-btn {
+    font-size: 16px;
+    padding: 10px 22px;
+  }
+  .image-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sec-7 h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+  .sec-7 p {
+    font-size: 16px;
+    text-align: center;
+  }
+  .foot-item {
+    padding: 40px 0;
+  }
+}
+
+/* Mobile phones (≤576px) */
+@media (max-width: 576px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav img {
+    width: 110px;
+    margin: 10px 0;
+  }
+  .sec-one h1 {
+    font-size: 24px;
+  }
+  .sec-one p {
+    font-size: 14px;
+  }
+  .hero-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+  .image-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .sec-5 {
+    font-size: 20px;
+  }
+  .sec-6 h2 {
+    font-size: 22px;
+  }
+  .sec-6-box h3 {
+    font-size: 18px;
+  }
+  footer .d-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+  .foot-item h2 {
+    font-size: 24px;
+  }
+}
